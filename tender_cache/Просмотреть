@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <link rel="shortcut icon" href="/public/img/favicon/favicon.png" />
+    <link href="/public/img/favicon/faviconnew.png" rel="apple-touch-icon" />
+
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no"
+    />
+
+    <meta property="og:title" content="Тендерплан — система поиска тендеров" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tenderplan.ru/" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta
+      property="og:image"
+      content="https://tenderplan.ru/public/img/og.png"
+    />
+    <meta
+      property="og:description"
+      content="Тендерплан — это система поиска и управления тендерами. Упрощает жизнь тендерного отдела. Помогает тратить меньше времени на рутину и больше — на полезные дела."
+    />
+    <meta property="og:updated_time" content="1541508652" />
+    <title>Тендерплан</title>
+  <link href="/fileviewer/public/css/3.5bd0246d2d7aec9c9238.css" rel="stylesheet"><link href="/fileviewer/public/css/1.f0010f3918e5144c7e97.css" rel="stylesheet"></head>
+  <body>
+    <div id="root"></div>
+    <textarea id="clipboard"></textarea>
+  <script type="text/javascript" src="/fileviewer/public/js/runtime.735a84c7e566877da3aa.js"></script><script type="text/javascript" src="/fileviewer/public/js/pdfjs.55df9d5c13b4b03523ab.js"></script><script type="text/javascript" src="/fileviewer/public/js/vendors.4eb320b88229f29bcddd.js"></script><script type="text/javascript" src="/fileviewer/public/js/main.483ef718ed1dfbe788a4.js"></script></body>
+</html>
